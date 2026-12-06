@@ -1,0 +1,15 @@
+.footer {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem clamp(1.25rem, 6vw, 5rem);
+    border-top: 1px solid var(--border-color);
+    background: var(--secondary-color);
+    color: var(--muted-color);
+    text-align: center;
+}
+
+.footer p {
+    font-size: 0.85rem;
+}

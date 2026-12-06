@@ -1,0 +1,38 @@
+.about-container {
+    position: relative;
+    min-height: 64svh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 1.15rem;
+    padding: clamp(5rem, 10vw, 8rem) clamp(1.5rem, 8vw, 6rem);
+    border-block: 1px solid var(--border-color);
+    background:
+        radial-gradient(ellipse at 90% 50%, rgb(233 230 34 / 5%), transparent 35%),
+        var(--surface-color);
+}
+
+.about-container h4 {
+    margin: 0;
+    color: var(--primary-color);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+.about-container h2 {
+    margin: 0;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    font-weight: 750;
+    letter-spacing: -0.055em;
+    line-height: 1.08;
+}
+
+.about-container p {
+    max-width: 48rem;
+    color: var(--muted-color);
+    font-size: clamp(1rem, 1.8vw, 1.15rem);
+    line-height: 1.85;
+}
