@@ -2,7 +2,7 @@
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    min-height: 100svh;
+    min-height: 64svh;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -56,7 +56,7 @@
     max-width: 9ch;
     margin: 0 0 1.5rem;
     color: var(--text-color, #fff);
-    font-size: clamp(3rem, 7vw, 5.75rem);
+    font-size: clamp(3rem, 7vw, 5rem);
     font-weight: 750;
     letter-spacing: -0.065em;
     line-height: 1.02;
