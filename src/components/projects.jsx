@@ -5,9 +5,9 @@ const GITHUB_USERNAME = 'xander127'
 
 const FALLBACK_PROJECTS = [
     {
-        name: 'jotcards',
+        name: 'JotCards',
         description: 'Proyecto basado en un juego de cartas con preguntas y retos',
-        language: 'CSS',
+        language: 'HTML - CSS - JS',
         html_url: 'https://github.com/xander127/jotcards',
         homepage: 'https://jotcards.vercel.app',
         stargazers_count: 0,
@@ -15,7 +15,7 @@ const FALLBACK_PROJECTS = [
     {
         name: 'Pokedex',
         description: 'Aplicación web inspirada en el universo Pokémon',
-        language: 'CSS',
+        language: 'HTML - CSS - JS',
         html_url: 'https://github.com/xander127/Pokedex',
         homepage: 'https://pokedex-ten-mu-29.vercel.app/',
         stargazers_count: 0,
