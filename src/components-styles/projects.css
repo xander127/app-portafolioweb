@@ -34,3 +34,147 @@
     font-size: clamp(1rem, 1.8vw, 1.15rem);
     line-height: 1.8;
 }
+
+.projects-status {
+    min-height: 1.5rem;
+}
+
+.projects-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin-top: 0.75rem;
+}
+
+.project-card {
+    min-height: 18rem;
+    display: flex;
+    flex-direction: column;
+    padding: 1.35rem;
+    border: 1px solid var(--border-color);
+    border-radius: 1rem;
+    background:
+        linear-gradient(145deg, rgb(233 230 34 / 4%), transparent 35%),
+        var(--surface-color);
+    transition: transform 180ms ease, border-color 180ms ease, background-color 180ms ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: rgb(233 230 34 / 38%);
+}
+
+.project-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.25rem;
+}
+
+.project-icon {
+    display: inline-grid;
+    width: 2.5rem;
+    height: 2.5rem;
+    place-items: center;
+    border: 1px solid rgb(233 230 34 / 35%);
+    border-radius: 0.7rem;
+    background: rgb(233 230 34 / 8%);
+    color: var(--primary-color);
+    font-family: var(--mono);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.project-language {
+    color: var(--muted-color);
+    font-size: 0.78rem;
+}
+
+.project-card h3 {
+    margin: 0 0 0.7rem;
+    overflow-wrap: anywhere;
+    font-size: 1.25rem;
+    letter-spacing: -0.02em;
+}
+
+.project-card p {
+    display: -webkit-box;
+    overflow: hidden;
+    margin: 0;
+    color: var(--muted-color);
+    font-size: 0.92rem;
+    line-height: 1.65;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: auto;
+    padding-top: 1.25rem;
+}
+
+.project-links a,
+.github-profile-link {
+    min-height: 2.5rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.55rem 0.85rem;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    color: var(--text-color);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: border-color 180ms ease, color 180ms ease, background-color 180ms ease;
+}
+
+.project-links a:hover,
+.github-profile-link:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.project-links .project-demo-link {
+    border-color: var(--primary-color);
+    background: var(--primary-color);
+    color: var(--text-color-secondary);
+}
+
+.project-links .project-demo-link:hover {
+    border-color: var(--primary-hover-color);
+    background: var(--primary-hover-color);
+    color: var(--text-color-secondary);
+}
+
+.github-profile-link {
+    margin-top: 0.75rem;
+}
+
+@media (max-width: 960px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 620px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        min-height: 16.5rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project-card,
+    .project-links a,
+    .github-profile-link {
+        transition: none;
+    }
+}
