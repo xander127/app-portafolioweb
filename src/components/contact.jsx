@@ -8,7 +8,7 @@ export function Contact() {
             <p>
                 Estoy listo para ayudarte a llevarlo a la web.
             </p>
-            <a href="mailto:dev.alexander@gmail.com">Enviar correo</a>
+            <a href="mailto:dev.alexandervillaber@gmail.com">Enviar correo</a>
         </section>
     );
 }
